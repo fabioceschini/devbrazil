@@ -173,10 +173,10 @@
 		.screenshot-grid img:hover {transform: scale(1.05);}
 
 		#gallery-dbmoney {
-		display: grid;
-					grid-template-columns: repeat(4, minmax(0, 1fr)) 300px;
-					gap: 20px;
-					align-items: center;
+			display: grid;
+			grid-template-columns: repeat(5, minmax(0, 1fr)) 100px;
+			gap: 15px;
+			align-items: stretch;			
 		}
 
 		#gallery-dbmoney-youtube {
@@ -667,13 +667,7 @@
         <div class="dbmoney-text">
             <h2 class="product-title product-title-flex">
                 dbMoney Personal&nbsp;&nbsp;
-				<span class="product-eyebrow eyebrow-blue" 
-					data-pt='<i class="fa-brands fa-windows"></i>&nbsp;Windows' 
-					data-en='<i class="fa-brands fa-windows"></i>&nbsp;Windows' 
-					data-es='<i class="fa-brands fa-windows"></i>&nbsp;Windows' 
-					data-fr='<i class="fa-brands fa-windows"></i>&nbsp;Windows' 
-					data-de='<i class="fa-brands fa-windows"></i>&nbsp;Windows'>
-				</span>
+				<span class="product-eyebrow eyebrow-blue"><i class="fa-brands fa-windows"></i>&nbsp;Windows</span>
      		</h2>
 
 			<p data-pt="O <strong>dbMoney Personal</strong> é um poderoso software de finanças pessoais desenvolvido para quem deseja retomar o controle total da sua vida financeira sem abrir mão da privacidade."
@@ -696,14 +690,23 @@
 					data-es='<i class="fa fa-star"></i>&nbsp;Premium: $ 29.99 (de por vida) <i class="fa-solid fa-circle-question"></i><span class="tooltip-text">Precio en USD. El valor final puede variar según la región o el tipo de cambio local en la Microsoft Store.</span>' 
 					data-fr='<i class="fa fa-star"></i>&nbsp;Premium: $ 29.99 (à vie) <i class="fa-solid fa-circle-question"></i><span class="tooltip-text">Prix en USD. Le montant final peut varier selon la région ou le taux de change local sur le Microsoft Store.</span>' 
 					data-de='<i class="fa fa-star"></i>&nbsp;Premium: $ 29.99 (lebenslang) <i class="fa-solid fa-circle-question"></i><span class="tooltip-text">Preis in USD. Der Endpreis kann je nach Region oder lokalem Wechselkurs im Microsoft Store variieren.</span>' 
-				>
-			</span>
+				></span>
         </div>
+
+		<div class="dbmoney-text" style="display: flex; flex-direction: column; align-items: center; gap: 0px;">
+			<a href="https://apps.microsoft.com/detail/9N0PB6XG7ZQT" 
+			   target="_blank" 
+			   class="btn-store-dbmoney-mini" 
+			   data-pt='<i class="fab fa-windows"></i>&nbsp;Baixar na Microsoft Store'
+			   data-en='<i class="fab fa-windows"></i>&nbsp;Get it from Microsoft Store' 
+			   data-es='<i class="fab fa-windows"></i>&nbsp;Obtener de Microsoft Store' 
+			   data-fr='<i class="fab fa-windows"></i>&nbsp;Télécharger sur Microsoft Store' 
+			   data-de='<i class="fab fa-windows"></i>&nbsp;Aus dem Microsoft Store herunterladen'>
+			</a>
+		</div>
     </div>
 	
 	<br>
-	<hr>
-	<br>	
 
     <div class="about-content">
 		<p data-pt="<strong_dbmoney>Seus dados pertencem a você, e a mais ninguém.</strong_dbmoney>" 
@@ -751,11 +754,11 @@
 			data-de='<i class="fas fa-bolt"></i>&nbsp;Native Performance'>
 		</span>
 		<span class="product-eyebrow eyebrow-gray" 
-			data-pt='<i class="fa-solid fa-download"></i>&nbsp;Importação de Extratos (OFX)'
-			data-en='<i class="fa-solid fa-download"></i>&nbsp;Bank Statement Import (OFX)'
-			data-es='<i class="fa-solid fa-download"></i>&nbsp;Importación de Extractos (OFX)'
-			data-fr='<i class="fa-solid fa-download"></i>&nbsp;Importation de Relevés (OFX)'
-			data-de='<i class="fa-solid fa-download"></i>&nbsp;Kontoauszugsimport (OFX)'
+			data-pt='<i class="fa-solid fa-download"></i>&nbsp;Importação de Extratos'
+			data-en='<i class="fa-solid fa-download"></i>&nbsp;Bank Statement Import'
+			data-es='<i class="fa-solid fa-download"></i>&nbsp;Importación de Extractos'
+			data-fr='<i class="fa-solid fa-download"></i>&nbsp;Importation de Relevés'
+			data-de='<i class="fa-solid fa-download"></i>&nbsp;Kontoauszugsimport'
 		</span>
 		<span class="product-eyebrow eyebrow-gray" 
 			data-pt='<i class="fa-solid fa-tag"></i>&nbsp;Categorização flexível'
@@ -774,7 +777,10 @@
 		   data-de="Screenshots"></a>
 	</h3>
 	<div class="screenshot-grid" id="gallery-dbmoney">
-	
+		<!--
+
+		-->
+		
 		<!-- Imagens visíveis -->
 		<img src="../../images/dbmoney_screen_01.webp"
 				alt="Screen 01" 
@@ -802,40 +808,38 @@
 				data-caption-fr="Écran principal des transactions (revenus et dépenses)"
 				data-caption-de="Hauptbildschirm für Buchungen (Einnahmen und Ausgaben)"
 				onclick="openModal(2, 'gallery-dbmoney')">
+				
+		<img src="../../images/dbmoney_screen_04.webp"
+			 alt="Screen 04"
+			 data-caption-pt="Tela de edição de lançamento e escolha de ícones para contas e categorias"
+			 data-caption-en="Transaction editing screen with icon selection for accounts and categories"
+			 data-caption-es="Pantalla de edición de movimientos y selección de iconos para cuentas y categorías"
+			 data-caption-fr="Écran de modification des transactions et choix des icônes para comptes et catégories"
+			 data-caption-de="Buchungsbearbeitung und Auswahl von Symbolen für Konten und Kategorien"
+			 onclick="openModal(3, 'gallery-dbmoney')">
 		
 		<!-- Acesso às demais imagens -->
-		<div class="gallery-more" onclick="openModal(3, 'gallery-dbmoney')">
-			<img src="../../images/dbmoney_screen_04.webp"
+		<div class="gallery-more" onclick="openModal(4, 'gallery-dbmoney')">
+			<img src="../../images/dbmoney_screen_05.webp"
 			     alt="More screenshots"
-				 data-caption-pt="Tela de edição de lançamento e escolha de ícones para contas e categorias"
-				 data-caption-en="Transaction editing screen with icon selection for accounts and categories"
-				 data-caption-es="Pantalla de edición de movimientos y selección de iconos para cuentas y categorías"
-				 data-caption-fr="Écran de modification des transactions et choix des icônes para comptes et catégories"
-				 data-caption-de="Buchungsbearbeitung und Auswahl von Symbolen für Konten und Kategorien">			
+				 data-caption-pt="Tela de edição de lançamento com campos personalizados pelo usuário"
+				 data-caption-en="Transaction editing screen with user-customized fields"
+				 data-caption-es="Pantalla de edición de movimientos con campos personalizados por el usuario"
+				 data-caption-fr="Écran de modification des transactions avec champs personnalisés par l'utilisateur"
+				 data-caption-de="Buchungsbearbeitung mit benutzerdefinierten Feldern">
 			<div class="gallery-more-overlay">
-				<span class="gallery-more-count">+14</span>
-				<!--
+				<span class="gallery-more-count">+17</span>
 				<small data-pt="Mais capturas"
 					   data-en="More screenshots"
 					   data-es="Más capturas"
 					   data-fr="Plus de captures"
 					   data-de="Weitere Screenshots">
 				</small>				
-				-->
 			</div>
 		</div>
-
+		
 		<!-- Imagens restantes: continuam disponíveis para o modal -->
 		<div class="gallery-hidden">			
-			<img src="../../images/dbmoney_screen_05.webp"
-					alt="Screen 05"
-					data-caption-pt="Tela de edição de lançamento com campos personalizados pelo usuário"
-					data-caption-en="Transaction editing screen with user-customized fields"
-					data-caption-es="Pantalla de edición de movimientos con campos personalizados por el usuario"
-					data-caption-fr="Écran de modification des transactions avec champs personnalisés par l'utilisateur"
-					data-caption-de="Buchungsbearbeitung mit benutzerdefinierten Feldern"
-					onclick="openModal(4, 'gallery-dbmoney')">
-
 			<img src="../../images/dbmoney_screen_06.webp"
 					alt="Screen 06"
 					data-caption-pt="Alto poder de manipulação de dados (customização de filtros)"
@@ -890,60 +894,103 @@
 					data-caption-de="Buchung in 2 oder mehr Raten aufteilen"
 					onclick="openModal(10, 'gallery-dbmoney')">
 
-    		<img src="../../images/dbmoney_screen_12.webp"
+			<img src="../../images/dbmoney_screen_12.webp"
 					alt="Screen 12"
-					data-caption-pt="Importação de extratos bancários OFX"
-					data-caption-en="OFX bank statement import"
-					data-caption-es="Importación de extractos bancarios OFX"
-					data-caption-fr="Importation de relevés bancaires OFX"
-					data-caption-de="Kontoauszugsimport (OFX)"
+					data-caption-pt="Importação de arquivos (OFX e CSV)"
+					data-caption-en="File import (OFX and CSV)"
+					data-caption-es="Importación de archivos (OFX y CSV)"
+					data-caption-fr="Importation de fichiers (OFX et CSV)"
+					data-caption-de="Dateiimport (OFX und CSV)"
 					onclick="openModal(11, 'gallery-dbmoney')">	
-
+					
     		<img src="../../images/dbmoney_screen_13.webp"
 					alt="Screen 13"
+					data-caption-pt="Automatizadores de importação"
+					data-caption-en="Import automation rules"
+					data-caption-es="Automatizadores de importación"
+					data-caption-fr="Automatisation des importations"
+					data-caption-de="Import-Automatisierungen"
+					onclick="openModal(12, 'gallery-dbmoney')">
+
+			<img src="../../images/dbmoney_screen_14.webp"
+					alt="Screen 14"
+					data-caption-pt="Gerenciador de arquivos CSV"
+					data-caption-en="CSV file manager"
+					data-caption-es="Gestor de archivos CSV"
+					data-caption-fr="Gestionnaire de fichiers CSV"
+					data-caption-de="CSV-Dateimanager"
+					onclick="openModal(13, 'gallery-dbmoney')">
+
+    		<img src="../../images/dbmoney_screen_15.webp"
+					alt="Screen 15"
 					data-caption-pt="Configurações da barra lateral (exibição, cálculo de saldos e aparência)"
 					data-caption-en="Sidebar settings (display, balance calculations, and appearance)"
 					data-caption-es="Configuración de la barra lateral (visualización, cálculo de saldos y apariencia)"
 					data-caption-fr="Paramètres de la barre latérale (affichage, calcul dos soldes et apparence)"
 					data-caption-de="Seitenleisten-Einstellungen (Anzeige, Saldenberechnung und Erscheinungsbild)"
-					onclick="openModal(12, 'gallery-dbmoney')">	
+					onclick="openModal(14, 'gallery-dbmoney')">	
 
-    		<img src="../../images/dbmoney_screen_14.webp"
-					alt="Screen 14"
+    		<img src="../../images/dbmoney_screen_16.webp"
+					alt="Screen 16"
 					data-caption-pt="Preferências (exibição, totalizadores, moeda padrão e campos personalizados)"
 					data-caption-en="Preferences (display, summary totals, default currency, and custom fields)"
 					data-caption-es="Preferencias (visualización, totalizadores, moneda predeterminada y campos personalizados)"
 					data-caption-fr="Préférences (affichage, totaliseurs, devise par défaut et champs personnalisés)"
 					data-caption-de="Einstellungen (Anzeige, Gesamtsummen, Standardwährung und benutzerdefinierte Felder)"
-					onclick="openModal(13, 'gallery-dbmoney')">	
+					onclick="openModal(15, 'gallery-dbmoney')">	
 
-    		<img src="../../images/dbmoney_screen_15.webp"
-					alt="Screen 15"
+    		<img src="../../images/dbmoney_screen_17.webp"
+					alt="Screen 17"
 					data-caption-pt="Configurações de aparência da tela de lançamentos e extrato bancário"
 					data-caption-en="Appearance settings for transactions and bank statement screens"
 					data-caption-es="Configuración de apariencia de la pantalla de movimientos y extracto bancario"
 					data-caption-fr="Paramètres d'apparence des écrans de transactions et relevés bancaires"
 					data-caption-de="Design-Einstellungen für Buchungen und Kontoauszüge"
-					onclick="openModal(14, 'gallery-dbmoney')">
+					onclick="openModal(16, 'gallery-dbmoney')">
 
-    		<img src="../../images/dbmoney_screen_16.webp"
-					alt="Screen 16"
+			<img src="../../images/dbmoney_screen_18.webp"
+					alt="Screen 18"
+					data-caption-pt="Configurações de aparência da tela de Dashboard"
+					data-caption-en="Appearance settings for the Dashboard screen"
+					data-caption-es="Configuración de apariencia de la pantalla de Dashboard"
+					data-caption-fr="Paramètres d'apparence de l'écran Tableau de bord"
+					data-caption-de="Design-Einstellungen für den Dashboard-Bildschirm"
+					onclick="openModal(17, 'gallery-dbmoney')">
+
+    		<img src="../../images/dbmoney_screen_19.webp"
+					alt="Screen 19"
 					data-caption-pt="Tela de manutenção de contas (ajuste de saldos e formato de moeda personalizado)"
 					data-caption-en="Account management screen (balance adjustments and custom currency format)"
 					data-caption-es="Pantalla de gestión de cuentas (ajuste de saldos y formato de moneda personalizado)"
 					data-caption-fr="Écran de gestion dos comptes (ajustement dos soldes et format de devise personnalisé)"
 					data-caption-de="Konto-Verwaltungsbildschirm (Saldo-Anpassungen und benutzerdefiniertes Währungsformat)"
-					onclick="openModal(15, 'gallery-dbmoney')">
+					onclick="openModal(18, 'gallery-dbmoney')">
 
-    		<img src="../../images/dbmoney_screen_17.webp"
-					alt="Screen 17"
+    		<img src="../../images/dbmoney_screen_20.webp"
+					alt="Screen 20"
 					data-caption-pt="Exemplo de relatório da tela de lançamentos"
 					data-caption-en="Sample transactions report"
 					data-caption-es="Ejemplo de informe de la pantalla de movimientos"
 					data-caption-fr="Exemple de rapport sur l'écran des transactions"
 					data-caption-de="Beispielbericht der Buchungsansicht"
-					onclick="openModal(16, 'gallery-dbmoney')">
+					onclick="openModal(19, 'gallery-dbmoney')">
+					
+			<img src="../../images/dbmoney_screen_21.webp"
+					alt="Screen 21"
+					data-caption-pt="Exemplo de relatório do Dashboard"
+					data-caption-en="Sample Dashboard report"
+					data-caption-es="Ejemplo de informe del Dashboard"
+					data-caption-fr="Exemple de rapport du Tableau de bord"
+					data-caption-de="Beispielbericht des Dashboards"
+					onclick="openModal(20, 'gallery-dbmoney')">
 		</div>
+		<!--
+		<div id="gallery-dbmoney-youtube">
+			<a href="https://www.youtube.com/watch?v=wLP-gaJQ5b0" target="_blank">
+				<img src="../../images/dbmoney_youtube.webp" alt="dbMoney on YouTube">
+			</a>
+		</div>		
+		-->
 	</div>
 	
     <h3 class="gallery-title-faq"><a data-pt="Planos e Versões" data-en="Plans & Versions" data-es="Planes y versiones" data-fr="Plans & Versions" data-de="Pläne & Versionen"></a></h3>
@@ -978,9 +1025,14 @@
 					<td><i class="fas fa-check-circle check-yes"></i><a data-pt=" Ilimitado" data-en=" Unlimited" data-es=" Ilimitado" data-fr=" Illimité" data-de=" Unbegrenzt"></a></td>
 				</tr>
 				<tr>
+					<td><i class="fa-solid fa-right-left"></i><a data-pt=" Transferência entre contas" data-en=" Account transfers" data-es=" Transferencia entre cuentas" data-fr=" Transfert entre comptes" data-de=" Kontoübertragungen"></a></td>
+					<td><i class="fas fa-check-circle check-yes"></i><a data-pt=" Ilimitado" data-en=" Unlimited" data-es=" Ilimitado" data-fr=" Illimité" data-de=" Unbegrenzt"></a></td>
+					<td><i class="fas fa-check-circle check-yes"></i><a data-pt=" Ilimitado" data-en=" Unlimited" data-es=" Ilimitado" data-fr=" Illimité" data-de=" Unbegrenzt"></a></td>
+				</tr>
+				<tr>
 					<td><i class="fas fa-columns"></i><a data-pt=" Campos customizáveis" data-en=" Custom Fields" data-es=" Campos personalizables" data-fr=" Champs personnalisables" data-de=" Benutzerdefinierte Felder"></a></td>
-					<td><span class="limit-text"><a data-pt="3 campos" data-en="3 fields" data-es="3 campos" data-fr="3 champs" data-de="3 Felder"></a></span></td>
-					<td><span class="limit-text"><a data-pt="3 campos" data-en="3 fields" data-es="3 campos" data-fr="3 champs" data-de="3 Felder"></a></span></td>
+					<td><span class="limit-text"><a data-pt="5 campos" data-en="5 fields" data-es="5 campos" data-fr="5 champs" data-de="5 Felder"></a></span></td>
+					<td><span class="limit-text"><a data-pt="5 campos" data-en="5 fields" data-es="5 campos" data-fr="5 champs" data-de="5 Felder"></a></span></td>
 				</tr>
 				<tr>
 					<td><i class="fas fa-edit"></i><a data-pt=" Lançamentos Manuais" data-en=" Manual Transactions" data-es=" Transacciones manuales" data-fr=" Transactions manuelles" data-de=" Manuelle Buchungen"></a></td>
@@ -1013,7 +1065,7 @@
 					<td><i class="fas fa-check-circle check-yes"></i><a data-pt=" Ilimitado" data-en=" Unlimited" data-es=" Ilimitado" data-fr=" Illimité" data-de=" Unbegrenzt"></a></td>
 				</tr>
 				<tr>
-					<td><i class="fas fa-file-import"></i><a data-pt=" Importação de extratos (OFX)" data-en=" Statement Import (OFX)" data-es=" Importación de extractos (OFX)" data-fr=" Importation de relevés (OFX)" data-de=" Kontoauszugsimport (OFX)"></a></td>
+					<td><i class="fas fa-file-import"></i><a data-pt=" Importação de extratos (OFX, CSV)" data-en=" Statement Import (OFX, CSV)" data-es=" Importación de extractos (OFX, CSV)" data-fr=" Importation de relevés (OFX, CSV)" data-de=" Kontoauszugsimport (OFX, CSV)"></a></td>
 					<td><span class="limit-text"><a data-pt="3 importações" data-en="3 imports" data-es="3 importaciones" data-fr="3 importations" data-de="3 Importe"></a></span></td>
 					<td><i class="fas fa-check-circle check-yes"></i><a data-pt=" Ilimitado" data-en=" Unlimited" data-es=" Ilimitado" data-fr=" Illimité" data-de=" Unbegrenzt"></a></td>
 				</tr>               
@@ -1167,7 +1219,7 @@
 				data-fr="7. Puis-je stocker et utiliser mes fichiers dans le cloud ?"
 				data-de="7. Kann ich meine Dateien in der Cloud speichern und nutzen?">
 			</summary>
-			<p data-pt="Sim, assim como um arquivo do Excel, você pode armazenar e utilizar seus arquivos na sua própria nuvem (OneDrive ou Google Drive) para fins de backup ou em outros computadores."
+			<p data-pt="Sim, assim como um arquivo do Excel, você pode armazenar e utilizar seus arquivos na sua própria nuvem (OneDrive ou Google Drive) para fins de backup ou utilização em outros computadores."
 			   data-en="Yes, just like an Excel file, you can store and use your data files in your own cloud storage (OneDrive or Google Drive) for backup purposes or to access them on other computers."
 			   data-es="Sí, al igual que un archivo de Excel, puede almacenar y utilizar sus archivos de datos en su propia nube (OneDrive o Google Drive) para realizar copias de seguridad o para acceder a ellos desde otras computadoras."
 			   data-fr="Oui, tout comme un fichier Excel, vous pouvez stocker et utiliser vos fichiers de données sur votre propre service cloud (OneDrive ou Google Drive) pour effectuer des sauvegardes ou y accéder depuis d'autres ordinateurs."
@@ -1266,11 +1318,26 @@
 		</details>
 		<details>
 			<summary
-				data-pt="14. Como funciona o suporte técnico caso eu precise de ajuda?"
-				data-en="14. How does technical support work if I need help?"
-				data-es="14. ¿Cómo funciona el soporte técnico si necesito ayuda?"
-				data-fr="14. Comment fonctionne l'assistance technique en cas de besoin ?"
-				data-de="14. Wie funktioniert der technische Support, wenn ich Hilfe benötige?">
+				data-pt="14. Já utilizo outro app ou planilha para controle financeiro, consigo importar meus lançamentos para o dbMoney?"
+				data-en="14. I already use another app or spreadsheet for financial management. Can I import my transactions into dbMoney?"
+				data-es="14. Ya utilizo otra aplicación o hoja de cálculo para el control financiero, ¿puedo importar mis movimientos a dbMoney?"
+				data-fr="14. J'utilise déjà une autre application ou un tableur pour ma gestion financière, puis-je importer mes opérations dans dbMoney ?"
+				data-de="14. Ich nutze bereits eine andere App oder Tabelle für meine Finanzverwaltung. Kann ich meine Buchungen in dbMoney importieren?">
+			</summary>
+			<p data-pt="Sim. Com o recurso de importação configurável de arquivos CSV, você pode importar lançamentos exportados de outros aplicativos financeiros ou salvos a partir de planilhas (Excel, Google Planilhas, etc.)."
+			   data-en="Yes. With the configurable CSV file import feature, you can import transactions exported from other financial apps or saved from spreadsheets (Excel, Google Sheets, etc.)."
+			   data-es="Sí. Con la función de importación configurable de archivos CSV, puede importar movimientos exportados desde otras aplicaciones financieras o guardados desde hojas de cálculo (Excel, Google Sheets, etc.)."
+			   data-fr="Oui. Grâce à la fonctionnalité d'importation configurable de fichiers CSV, vous pouvez importer des opérations exportées depuis d'autres applications financières ou enregistrées à partir de tableurs (Excel, Google Sheets, etc.)."
+			   data-de="Ja. Mit der konfigurierbaren CSV-Dateiimportfunktion können Sie Buchungen importieren, die aus anderen Finanz-Apps exportiert oder aus Tabellenkalkulationen (Excel, Google Sheets usw.) gespeichert wurden.">
+			</p>
+		</details>
+		<details>
+			<summary
+				data-pt="15. Como funciona o suporte técnico caso eu precise de ajuda?"
+				data-en="15. How does technical support work if I need help?"
+				data-es="15. ¿Cómo funciona el soporte técnico si necesito ayuda?"
+				data-fr="15. Comment fonctionne l'assistance technique en cas de besoin ?"
+				data-de="15. Wie funktioniert der technische Support, wenn ich Hilfe benötige?">
 			</summary>
 			<p data-pt="O suporte técnico pode ser acionado a qualquer momento pelo e-mail <a href='mailto:support@devbrazil.com'>support@devbrazil.com</a> ou pelo formulário de contato desta página."
 			   data-en="Technical support can be reached at any time via email at <a href='mailto:support@devbrazil.com'>support@devbrazil.com</a> or through the contact form on this page."
@@ -1305,6 +1372,16 @@
 			<span data-pt="Alemão" data-en="German" data-es="Alemán" data-fr="Allemand" data-de="Deutsch">Alemão</span>			
 		</div>
 	</div>
+
+	<a href="https://apps.microsoft.com/detail/9N0PB6XG7ZQT" 
+		target="_blank" 
+		class="btn-store-dbmoney" 
+		data-pt='<i class="fab fa-windows"></i>&nbsp;Baixar na Microsoft Store'
+		data-en='<i class="fab fa-windows"></i>&nbsp;Get it from Microsoft Store' 
+		data-es='<i class="fab fa-windows"></i>&nbsp;Obtener de Microsoft Store' 
+		data-fr='<i class="fab fa-windows"></i>&nbsp;Télécharger sur Microsoft Store' 
+		data-de='<i class="fab fa-windows"></i>&nbsp;Aus dem Microsoft Store herunterladen'>
+	</a>
 </div>
 
 <div id="myModal" class="modal">

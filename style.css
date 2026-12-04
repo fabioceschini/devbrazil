@@ -202,15 +202,21 @@ strong_dbmoney { color: var(--azul-dbmoney); font-size: 1.0rem; font-weight: bol
 .gallery-title-purple {color: var(--roxo-dbradio); margin: 40px 0 20px; border-bottom: 2px solid #eee; padding-bottom: 10px; font-size: 1.4rem;}
 .gallery-title-green  {color: var(--verde-dev); margin: 40px 0 20px; border-bottom: 2px solid #eee; padding-bottom: 10px; font-size: 1.6rem;}
 
-.screenshot-grid {display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 12px;}
+.screenshot-grid {display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 15px;}
 .screenshot-grid img {width: 100%; border-radius: 8px; cursor: pointer; box-shadow: 0 4px 8px rgba(0,0,0,0.1); transition: transform 0.2s;}
 .screenshot-grid img:hover {transform: scale(1.05);}
 
 #gallery-dbmoney {
-    display: grid;
-	grid-template-columns: repeat(4, minmax(0, 1fr)) 300px;
+	/*
+    display: grid;	
+	grid-template-columns: repeat(5, minmax(0, 1fr)) 100px;
 	gap: 20px;
 	align-items: center;
+	*/	
+	display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr)) 100px;
+    gap: 15px;
+    align-items: stretch;
 }
 
 #gallery-dbmoney-youtube {
@@ -233,18 +239,18 @@ strong_dbmoney { color: var(--azul-dbmoney); font-size: 1.0rem; font-weight: bol
 	height: auto;
 }
 
-.gallery-more {
+.gallery-more {	
     position: relative;
 	cursor: pointer;
 	overflow: hidden;
-	width: 100%; 
+	width: 100%;
 	border-radius: 8px; 
     box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
 	transition: transform 0.2s;
 }
 
-.gallery-more img {
-    display: block;
+.gallery-more img {    
+	display: block;
 	width: 100%;
 	height: 100%;
 	object-fit: cover;
