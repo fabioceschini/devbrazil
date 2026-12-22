@@ -534,13 +534,13 @@ footer {
 
 .faq{border-top:1px solid #ffffff}
 .faq details{border-bottom:1px solid #eee}
-.faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px;padding:16px 8px;color:#585755;font-size: 1rem; font-weight: normal; cursor:pointer;list-style:none;transition:color 140ms cubic-bezier(.2,.7,.2,1),background-color 140ms cubic-bezier(.2,.7,.2,1),padding 180ms cubic-bezier(.2,.7,.2,1)}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:46px;padding:10px 8px;color:#585755;font-size: 1rem; font-weight: normal; cursor:pointer;list-style:none;transition:color 140ms cubic-bezier(.2,.7,.2,1),background-color 140ms cubic-bezier(.2,.7,.2,1),padding 180ms cubic-bezier(.2,.7,.2,1)}
 .faq summary:hover{color:var(--azul-dbmoney);background:rgba(245, 245, 245, 0.68);padding-inline:12px}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"";width:10px;height:10px;flex:0 0 auto;color:var(--azul-dbmoney);background:linear-gradient(currentColor 0 0) center/100% 2px no-repeat,linear-gradient(currentColor 0 0) center/2px 100% no-repeat;transition:background-size 140ms cubic-bezier(.2,.7,.2,1),transform 180ms cubic-bezier(.2,.7,.2,1)}
 .faq details[open] summary::after{content:"";background-size:100% 2px,2px 0;transform:rotate(180deg)}
 .faq details[open] summary{color:var(--azul-dbmoney); font-weight: bold;}
-.faq details p{margin:0 8px 24px;color:#4b473f;font-size:.96rem;text-wrap:pretty}   /*max-width:66ch;*/
+.faq details p{margin:2px 8px 20px;color:#4b473f;font-size:.96rem;text-wrap:pretty}   /*max-width:66ch;*/
 .faq details[open] p{animation:disclosure-in 180ms cubic-bezier(.2,.7,.2,1) both}
 
 .custom-tooltip {
@@ -814,4 +814,44 @@ footer {
 
     .contact-modal { padding: 15px; }
     .contact-modal-content { padding: 28px 20px; }
+}
+
+/* ==========================================================
+   MODO PRODUTO ÚNICO  →  /pt/?product=dbmoney
+   Mostra só o cartão do produto: sem menu, sem rodapé e sem a
+   faixa colorida lateral.
+   ========================================================== */
+
+/* 1) esconde os outros cartões (inclui o cartão "DevBrazil") */
+html[data-product="dbmoney"] .product-card:not(#dbmoney),
+html[data-product="dbpdf"]   .product-card:not(#dbpdf),
+html[data-product="dbradio"] .product-card:not(#dbradio),
+html[data-product="dbnotes"] .product-card:not(#dbnotes) {
+    display: none;
+}
+
+/* 2) esconde o menu superior e a barra inferior */
+html[data-product] header,
+html[data-product] footer {
+    display: none;
+}
+
+/* 3) fundo branco e cartão sem "moldura" (ideal para embutir no app) */
+html[data-product],
+html[data-product] body {
+    background: #fff;
+}
+
+html[data-product] .product-card {
+    border-left: none;       /* faixa colorida lateral */
+    border-top: none;        /* faixa colorida no celular */
+    border-radius: 0;
+    box-shadow: none;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+/* 4) <br> que reservavam espaço para o menu e separavam os cartões */
+html[data-product] body > br {
+    display: none;
 }

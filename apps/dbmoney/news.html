@@ -67,9 +67,13 @@
 		}
 
 		.gallery-title { color: var(--azul-dbmoney); margin: 40px 0 20px; border-bottom: 2px solid #eee; padding-bottom: 10px; font-size: 1.4rem; }
-		.screenshot-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 12px; }
+		.screenshot-grid { 
+			display: grid; 
+			grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+			gap: 12px; }
 		.screenshot-grid img { 
-			width: 100%; border-radius: 8px; cursor: pointer; 
+			width: 100%;
+			border-radius: 8px; cursor: pointer; 
 			box-shadow: 0 4px 8px rgba(0,0,0,0.1); transition: transform 0.2s;
 		}
 		.screenshot-grid img:hover { transform: scale(1.05); }
@@ -162,7 +166,7 @@
 			font-size: 0.9rem;
 			color: var(--cinza-escuro);
 			padding-left: 1.2rem;
-			position: relative;		
+			position: relative;
 		}
 		
 
@@ -524,37 +528,25 @@
             
             <div class="versao">
                 <div class="versao-header">
-                    <h3 class="versao-numero">v1.1.0</h3>
-					<span class="versao-data"><a data-pt="04 de Dezembro de 2026"
-                                                 data-en="December 4, 2026"
-                                                 data-es="4 de diciembre de 2026"
-                                                 data-fr="4 décembre 2026"
-                                                 data-de="4. Dezember 2026"></a></span>
+                    <h3 class="versao-numero">v1.1.1</h3>
+					<span class="versao-data">
+						<a data-pt="22 de dezembro de 2026"
+						   data-en="December 22, 2026"
+						   data-es="22 de diciembre de 2026"
+						   data-fr="22 décembre 2026"
+						   data-de="22. Dezember 2026">
+						</a>
+					</span>						
                 </div>
-                <h4 class="versao-titulo"><a data-pt="Nova versão disponível"
+
+				<h4 class="versao-titulo"><a data-pt="Nova versão disponível"
                                              data-en="New version available"
                                              data-es="Nueva versión disponible"
                                              data-fr="Nouvelle version disponible"
-                                             data-de="Neue Version verfügbar"></a></h4>
-                                             
-                <ul class="alteracoes">
-                    <li class="alteracao-item"><a data-pt="Nesta última versão, preparamos um pacote com muitas novidades e melhorias:"
-                                                  data-en="In this latest version, we have prepared a package with many new features and improvements:"
-                                                  data-es="En esta última versión, hemos preparado un paquete con muchas novedades y mejoras:"
-                                                  data-fr="Dans cette dernière version, nous avons préparé un ensemble riche en nouveautés et améliorations :"
-                                                  data-de="In dieser neuesten Version haben wir ein Paket mit vielen Neuerungen und Verbesserungen vorbereitet:"></a></li>
-                </ul>
-                
-                <hr>
+                                             data-de="Neue Version verfügbar"></a>
+				</h4>
 
-                <h4 class="versao-titulo-sub"><a data-pt='<i class="fa-regular fa-image"></i>&nbsp;&nbsp;Ícones (contas e categorias)'
-                                                 data-en='<i class="fa-solid fa-heart"></i>&nbsp;&nbsp;Icons (accounts and categories)'
-                                                 data-es='<i class="fa-regular fa-image"></i>&nbsp;&nbsp;Iconos (cuentas y categorías)'
-                                                 data-fr='<i class="fa-regular fa-image"></i>&nbsp;&nbsp;Icônes (comptes et catégories)'
-                                                 data-de='<i class="fa-regular fa-image"></i>&nbsp;&nbsp;Symbole (Konten und Kategorien)'></a>
-                </h4>
-                
-                <ul class="alteracoes">
+				 <ul class="alteracoes">
                     <li class="alteracao-item">
                         <span class="tag tag-quente">
                             <a data-pt='<i class="fa-solid fa-fire"></i>Novo'
@@ -564,177 +556,14 @@
                                data-de='<i class="fa-solid fa-fire"></i>Neu'>
                             </a>
                         </span>
-                        <a data-pt="Nova aba de ícones totalmente personalizáveis, permitindo até 96 ícones para utilizar em suas contas e categorias."
-                           data-en="New tab of fully customizable icons, allowing up to 96 icons to use across your accounts and categories."
-                           data-es="Nueva pestaña de iconos totalmente personalizables, que permite hasta 96 iconos para utilizar en sus cuentas y categorías."
-                           data-fr="Nouvel onglet d'icônes entièrement personnalisables, permettant d'utiliser jusqu'à 96 icônes pour vos comptes et catégories."
-                           data-de="Neuer Tab mit vollständig anpassbaren Symbolen, der bis zu 96 Symbole für Ihre Konten und Kategorien ermöglicht.">
+                        <a data-pt="Nova aba de lançamentos financeiros em formato de <strong>calendário</strong>."
+                           data-en="New financial transactions tab in a <strong>calendar</strong> view."
+                           data-es="Nueva pestaña de movimientos financieros en formato de <strong>calendario</strong>."
+                           data-fr="Nouvel onglet des opérations financières au format <strong>calendrier</strong>."
+                           data-de="Neuer Tab für Finanzbuchungen im <strong>Kalenderformat</strong>.">
                         </a>
                     </li>
-                </ul>
-                
-                <hr>
-                        
-                <h4 class="versao-titulo-sub"><a data-pt='<i class="fa-solid fa-chart-pie"></i>&nbsp;&nbsp;Dashboard'
-                                                 data-en='<i class="fa-solid fa-chart-pie"></i>&nbsp;&nbsp;Dashboard'
-                                                 data-es='<i class="fa-solid fa-chart-pie"></i>&nbsp;&nbsp;Panel de control'
-                                                 data-fr='<i class="fa-solid fa-chart-pie"></i>&nbsp;&nbsp;Tableau de bord'
-                                                 data-de='<i class="fa-solid fa-chart-pie"></i>&nbsp;&nbsp;Dashboard'></a>
-                </h4>
-                                                 
-                <ul class="alteracoes">
-                    <li class="alteracao-item">
-						<span class="tag tag-quente">
-                            <a data-pt='<i class="fa-solid fa-fire"></i>Novo'
-                               data-en='<i class="fa-solid fa-fire"></i>New' 
-                               data-es='<i class="fa-solid fa-fire"></i>Nuevo' 
-                               data-fr='<i class="fa-solid fa-fire"></i>Nouv.' 
-                               data-de='<i class="fa-solid fa-fire"></i>Neu'>
-                            </a>
-                        </span>
-                        <a data-pt="5 gráficos personalizáveis para receitas e despesas (Pizza, Rosca, Barras, Área e Linha)."
-                           data-en="5 customizable charts for income and expenses (Pie, Doughnut, Bar, Area, and Line)."
-                           data-es="5 gráficos personalizables para ingresos y gastos (Circular, Anillos, Barras, Área y Líneas)."
-                           data-fr="5 graphiques personnalisables pour les revenus et les dépenses (Circulaire, Anneau, Barres, Aires et Courbes)."
-                           data-de="5 anpassbare Diagramme für Einnahmen und Ausgaben (Kreis-, Ring-, Balken-, Flächen- und Liniendiagramm).">
-                        </a>
-                    </li>
-                    <li class="alteracao-item">
-						<span class="tag tag-quente">
-                            <a data-pt='<i class="fa-solid fa-fire"></i>Novo'
-                               data-en='<i class="fa-solid fa-fire"></i>New' 
-                               data-es='<i class="fa-solid fa-fire"></i>Nuevo' 
-                               data-fr='<i class="fa-solid fa-fire"></i>Nouv.' 
-                               data-de='<i class="fa-solid fa-fire"></i>Neu'>
-                            </a>
-                        </span>
-                        <a data-pt="4 novos relatórios gráficos."
-                           data-en="4 new graphical reports."
-                           data-es="4 nuevos informes gráficos."
-                           data-fr="4 nouveaux rapports graphiques."
-                           data-de="4 neue grafische Berichte.">
-                        </a>
-                    </li>
-                    <li class="alteracao-item">
-						<span class="tag tag-quente">
-                            <a data-pt='<i class="fa-solid fa-fire"></i>Novo'
-                               data-en='<i class="fa-solid fa-fire"></i>New' 
-                               data-es='<i class="fa-solid fa-fire"></i>Nuevo' 
-                               data-fr='<i class="fa-solid fa-fire"></i>Nouv.' 
-                               data-de='<i class="fa-solid fa-fire"></i>Neu'>
-                            </a>
-                        </span>
-                        <a data-pt="Identificador de valores para lançamentos <b>sem categoria</b> vinculada."
-                           data-en="Value identifier for transactions <b>without a linked category</b>."
-                           data-es="Identificador de valores para movimientos <b>sin categoría</b> vinculada."
-                           data-fr="Identifiant des montants pour les opérations <b>sans catégorie</b> associée."
-                           data-de="Wertkennzeichnung für Buchungen ohne verknüpfte Kategorie.">
-                        </a>
-                    </li>
-                    <li class="alteracao-item">
-                        <span class="tag tag-novo">
-                            <a data-pt="Novo" data-en="New" data-es="Nuevo" data-fr="Nouveau" data-de="Neu"></a>
-                        </span>
-                        <a data-pt="Detalhamento de categorias e subcategorias."
-                           data-en="Breakdown of categories and subcategories."
-                           data-es="Desglose de categorías y subcategorías."
-                           data-fr="Détail des catégories et sous-catégories."
-                           data-de="Aufschlüsselung von Kategorien und Unterkategorien.">
-                        </a>
-                    </li>
-                    <li class="alteracao-item">
-                        <span class="tag tag-novo">
-                            <a data-pt="Novo" data-en="New" data-es="Nuevo" data-fr="Nouveau" data-de="Neu"></a>
-                        </span>
-                        <a data-pt="Exportação de receitas e despesas (Excel e PDF)."
-                           data-en="Export of income and expenses (Excel and PDF)."
-                           data-es="Exportación de ingresos y gastos (Excel y PDF)."
-                           data-fr="Exportation des revenus et des dépenses (Excel et PDF)."
-                           data-de="Export von Einnahmen und Ausgaben (Excel und PDF).">
-                        </a>
-                    </li>
-                </ul>
-                
-                <hr>
 
-                <h4 class="versao-titulo-sub"><a data-pt='<i class="fa-solid fa-money-bill-1"></i>&nbsp;&nbsp;Lançamentos'
-                                                 data-en='<i class="fa-solid fa-money-bill-1"></i>&nbsp;&nbsp;Transactions'
-                                                 data-es='<i class="fa-solid fa-money-bill-1"></i>&nbsp;&nbsp;Movimientos'
-                                                 data-fr='<i class="fa-solid fa-money-bill-1"></i>&nbsp;&nbsp;Opérations'
-                                                 data-de='<i class="fa-solid fa-money-bill-1"></i>&nbsp;&nbsp;Buchungen'></a>
-                </h4>
-                
-                <ul class="alteracoes">
-                    <li class="alteracao-item">
-						<span class="tag tag-quente">
-                            <a data-pt='<i class="fa-solid fa-fire"></i>Novo' 
-							   data-en='<i class="fa-solid fa-fire"></i>New' 
-							   data-es='<i class="fa-solid fa-fire"></i>Nuevo'
-							   data-fr='<i class="fa-solid fa-fire"></i>Nouv.'
-							   data-de='<i class="fa-solid fa-fire"></i>Neu'></a>
-                        </span>
-                        <a data-pt="Nova tela de transferência entre contas."
-                           data-en="New screen for transfers between accounts."
-                           data-es="Nueva pantalla de transferencia entre cuentas."
-                           data-fr="Nouvel écran de virement entre comptes."
-                           data-de="Neuer Bildschirm für Umbuchungen zwischen Konten.">
-                        </a>
-                    </li>
-                    <li class="alteracao-item">
-						<span class="tag tag-quente">
-                            <a data-pt='<i class="fa-solid fa-fire"></i>Novo'
-                               data-en='<i class="fa-solid fa-fire"></i>New' 
-                               data-es='<i class="fa-solid fa-fire"></i>Nuevo' 
-                               data-fr='<i class="fa-solid fa-fire"></i>Nouv.' 
-                               data-de='<i class="fa-solid fa-fire"></i>Neu'>
-                            </a>
-                        </span>
-                        <a data-pt="3 novos identificadores (<b>Sem categoria</b>, <b>Sem contato</b> e <b>Sem marcador</b>) para filtrar e totalizar lançamentos sem esses campos definidos."
-                           data-en="3 new identifiers (<b>Uncategorized</b>, <b>No contact</b>, and <b>No tag</b>) to filter and total transactions without these fields defined."
-                           data-es="3 nuevos identificadores (<b>Sin categoría</b>, <b>Sin contacto</b> y <b>Sin marcador</b>) para filtrar y totalizar movimientos sin estos campos definidos."
-                           data-fr="3 nouveaux identifiants (<b>Non catégorisé</b>, <b>Sans contact</b> et <b>Sans marqueur</b>) pour filtrer et totaliser les opérations sans ces champs définis."
-                           data-de="3 neue Kennzeichnungen (<b>Ohne Kategorie</b>, <b>Ohne Kontakt</b> und <b>Ohne Markierung</b>) zum Filtern und Summieren von Buchungen ohne diese festgelegten Felder.">
-                        </a>
-                    </li>
-                    <li class="alteracao-item">
-						<span class="tag tag-quente">
-                            <a data-pt='<i class="fa-solid fa-fire"></i>Novo'
-                               data-en='<i class="fa-solid fa-fire"></i>New' 
-                               data-es='<i class="fa-solid fa-fire"></i>Nuevo' 
-                               data-fr='<i class="fa-solid fa-fire"></i>Nouv.' 
-                               data-de='<i class="fa-solid fa-fire"></i>Neu'>
-                            </a>
-                        </span>
-						<a data-pt="Mais 2 novos campos totalmente personalizáveis pelo usuário (total de 5 campos personalizáveis)."
-                           data-en="2 more new fully user-customizable fields (5 customizable fields in total)."
-                           data-es="2 nuevos campos adicionales totalmente personalizables por el usuario (5 campos personalizables en total)."
-                           data-fr="2 nouveaux champs supplémentaires entièrement personnalisables par l'utilisateur (5 champs personnalisables au total)."
-                           data-de="2 weitere neue, vollständig benutzerdefinierte Felder (insgesamt 5 benutzerdefinierte Felder).">
-                        </a>
-                    </li>
-                    <li class="alteracao-item">
-                        <span class="tag tag-novo">
-                            <a data-pt="Novo" data-en="New" data-es="Nuevo" data-fr="Nouveau" data-de="Neu"></a>
-                        </span>
-                        <a data-pt="Campo referente à nota do extrato bancário (para transações importadas)."
-                           data-en="Field for the bank statement memo (for imported transactions)."
-                           data-es="Campo referente a la nota del extracto bancario (para transacciones importadas)."
-                           data-fr="Champ relatif au libellé du relevé bancaire (pour les opérations importées)."
-                           data-de="Feld für die Kontoauszugsnotiz (für importierte Transaktionen).">
-                        </a>
-                    </li>
-                    <li class="alteracao-item">
-                        <span class="tag tag-novo">
-                            <a data-pt="Novo" data-en="New" data-es="Nuevo" data-fr="Nouveau" data-de="Neu"></a>
-                        </span>
-                        <a data-pt='Campo <B>Tipo de Entrada</B> do lançamento, que identifica a origem do cadastro (manual, importação de extrato bancário, geração em lote, etc.). Pode ser exibido ou ocultado nas colunas personalizadas do grid.'
-                           data-en='Transaction <B>Input type</B> field, which identifies how the entry was created (manual, bank statement import, batch generation, etc.). Can be shown or hidden in the custom grid columns.'
-                           data-es='Campo <B>Tipo de entrada</B> del movimiento, que identifica el origen del registro (manual, importación de extracto bancario, generación por lotes, etc.). Puede mostrarse u ocultarse en las columnas personalizadas de la cuadrícula.'
-                           data-fr='Champ <B>Type de saisie</B> de l’opération, qui identifie l’origine de l’enregistrement (manuelle, importation de relevé bancaire, génération par lot, etc.). Peut être affiché ou masqué dans les colonnes personnalisées de la grille.'
-                           data-de='Feld <B>Eingabetyp</B> der Buchung, das die Herkunft des Eintrags angibt (manuell, Kontoauszugsimport, Stapelverarbeitung usw.). Kann in den benutzerdefinierten Tabellenspalten ein- oder ausgeblendet werden.'>
-                        </a>
-                    </li>
-                    
                     <li class="alteracao-item">
                         <span class="tag tag-correcao">
                             <a data-pt="Correção" 
@@ -744,84 +573,15 @@
                                data-de="Behoben">
                             </a>
                         </span>
-                        <a data-pt="Correção no posicionamento do registro ao excluir uma categoria ou subcategoria."
-                           data-en="Fixed record positioning when deleting a category or subcategory."
-                           data-es="Corrección en el posicionamiento del registro al eliminar una categoría o subcategoría."
-                           data-fr="Correction du positionnement de l'enregistrement lors de la suppression d'une catégorie ou sous-catégorie."
-                           data-de="Korrektur der Datensatzpositionierung beim Löschen einer Kategorie oder Unterkategorie.">
+                        <a data-pt="Correção no botão imprimir do submenu de despesas (Dashboard)."
+                           data-en="Fixed the print button in the expenses submenu (Dashboard)."
+                           data-es="Corrección en el botón imprimir del submenú de gastos (Panel de control)."
+                           data-fr="Correction du bouton d'impression dans le sous-menu des dépenses (Tableau de bord)."
+                           data-de="Korrektur der Drucktaste im Untermenü für Ausgaben (Dashboard).">
                         </a>
                     </li>
-                </ul>
-                
-                <hr>
-                
-                <h4 class="versao-titulo-sub"><a data-pt='<i class="fa-solid fa-download"></i>&nbsp;&nbsp;Importação'
-                                                 data-en='<i class="fa-solid fa-download"></i>&nbsp;&nbsp;Import'
-                                                 data-es='<i class="fa-solid fa-download"></i>&nbsp;&nbsp;Importación'
-                                                 data-fr='<i class="fa-solid fa-download"></i>&nbsp;&nbsp;Importation'
-                                                 data-de='<i class="fa-solid fa-download"></i>&nbsp;&nbsp;Import'></a>
-                </h4>
-                <ul class="alteracoes">
-                    <li class="alteracao-item">
-						<span class="tag tag-quente">
-                            <a data-pt='<i class="fa-solid fa-fire"></i>Novo'
-                               data-en='<i class="fa-solid fa-fire"></i>New' 
-                               data-es='<i class="fa-solid fa-fire"></i>Nuevo' 
-                               data-fr='<i class="fa-solid fa-fire"></i>Nouv.' 
-                               data-de='<i class="fa-solid fa-fire"></i>Neu'>
-                            </a>
-                        </span>
-                        <a data-pt="Importação de arquivos de extrato bancário no padrão <b>CSV</b> (configurável)."
-                           data-en="Import of bank statement files in <b>CSV</b> format (configurable)."
-                           data-es="Importación de archivos de extracto bancario en formato <b>CSV</b> (configurable)."
-                           data-fr="Importation de fichiers de relevés bancaires au format <b>CSV</b> (configurable)."
-                           data-de="Import von Kontoauszugsdateien im <b>CSV</b>-Format (konfigurierbar).">
-                        </a>
-                    </li>
+
 					<li class="alteracao-item">
-						<span class="tag tag-quente">
-                            <a data-pt='<i class="fa-solid fa-fire"></i>Novo'
-                               data-en='<i class="fa-solid fa-fire"></i>New' 
-                               data-es='<i class="fa-solid fa-fire"></i>Nuevo' 
-                               data-fr='<i class="fa-solid fa-fire"></i>Nouv.' 
-                               data-de='<i class="fa-solid fa-fire"></i>Neu'>
-                            </a>
-                        </span>
-                        <a data-pt="Importação de lançamentos de outros apps ou planilhas no padrão <b>CSV</b> (configurável)."
-                           data-en="Import of transactions from other apps or spreadsheets in <b>CSV</b> format (configurable)."
-                           data-es="Importación de movimientos desde otras aplicaciones u hojas de cálculo en formato <b>CSV</b> (configurable)."
-                           data-fr="Importation d'opérations depuis d'autres applications ou tableurs au format <b>CSV</b> (configurable)."
-                           data-de="Import von Buchungen aus anderen Apps oder Tabellenkalkulationen im <b>CSV</b>-Format (konfigurierbar).">
-                        </a>
-                    </li>
-                    <li class="alteracao-item">
-						<span class="tag tag-quente">
-                            <a data-pt='<i class="fa-solid fa-fire"></i>Novo'
-                               data-en='<i class="fa-solid fa-fire"></i>New' 
-                               data-es='<i class="fa-solid fa-fire"></i>Nuevo' 
-                               data-fr='<i class="fa-solid fa-fire"></i>Nouv.' 
-                               data-de='<i class="fa-solid fa-fire"></i>Neu'>
-                            </a>
-                        </span>
-                        <a data-pt="Opção para salvar o progresso da importação do extrato bancário ao fechar o arquivo de dados."
-                           data-en="Option to save bank statement import progress when closing the data file."
-                           data-es="Opción para guardar el progreso de la importación del extracto bancario al cerrar el archivo de datos."
-                           data-fr="Option permettant d'enregistrer la progression de l'importation du relevé bancaire lors de la fermeture du fichier de données."
-                           data-de="Option zum Speichern des Fortschritts beim Kontoauszugsimport beim Schließen der Datendatei.">
-                        </a>
-                    </li>
-                    <li class="alteracao-item">
-                        <span class="tag tag-novo">
-                            <a data-pt="Novo" data-en="New" data-es="Nuevo" data-fr="Nouveau" data-de="Neu"></a>
-                        </span>
-                        <a data-pt="Campo de nota do extrato bancário no grid de importação."
-                           data-en="Bank statement memo field in the import grid."
-                           data-es="Campo de nota del extracto bancario en la cuadrícula de importación."
-                           data-fr="Champ de libellé du relevé bancaire dans la grille d'importation."
-                           data-de="Feld für die Kontoauszugsnotiz im Importraster.">
-                        </a>
-                    </li>
-                    <li class="alteracao-item">
                         <span class="tag tag-correcao">
                             <a data-pt="Correção" 
                                data-en="Fix" 
@@ -830,166 +590,15 @@
                                data-de="Behoben">
                             </a>
                         </span>
-                        <a data-pt="Correção nas rotinas e regras de uso dos automatizadores."
-                           data-en="Fixed routines and usage rules for automation rules."
-                           data-es="Corrección en las rutinas y reglas de uso de los automatizadores."
-                           data-fr="Correction des routines et des règles d'utilisation des automatismes."
-                           data-de="Korrektur der Routinen und Verwendungsregeln für Automatisierungen.">
+                        <a data-pt="Correção na atualização dos saldos ao realizar um lançamento a débito ou a crédito."
+                           data-en="Fixed balance updates when recording a debit or credit transaction."
+                           data-es="Corrección en la actualización de saldos al registrar un movimiento de débito o crédito."
+                           data-fr="Correction de la mise à jour des soldes lors de l'enregistrement d'une opération de débit ou de crédit."
+                           data-de="Korrektur der Saldoaktualisierung beim Buchen einer Soll- oder Habentransaktion.">
                         </a>
                     </li>
                 </ul>
-                
-                <hr>
-                
-                <h4 class="versao-titulo-sub"><a data-pt='<i class="fa-regular fa-file-lines"></i>&nbsp;&nbsp;Relatórios'
-                                                 data-en='<i class="fa-regular fa-file-lines"></i>&nbsp;&nbsp;Reports'
-                                                 data-es='<i class="fa-regular fa-file-lines"></i>&nbsp;&nbsp;Informes'
-                                                 data-fr='<i class="fa-regular fa-file-lines"></i>&nbsp;&nbsp;Rapports'
-                                                 data-de='<i class="fa-regular fa-file-lines"></i>&nbsp;&nbsp;Berichte'></a>
-                </h4>
-                <ul class="alteracoes">
-                    <li class="alteracao-item">
-						<span class="tag tag-quente">
-                            <a data-pt='<i class="fa-solid fa-fire"></i>Novo'
-                               data-en='<i class="fa-solid fa-fire"></i>New' 
-                               data-es='<i class="fa-solid fa-fire"></i>Nuevo' 
-                               data-fr='<i class="fa-solid fa-fire"></i>Nouv.' 
-                               data-de='<i class="fa-solid fa-fire"></i>Neu'>
-                            </a>
-                        </span>
-                        <a data-pt="Relatórios do Dashboard (Resumo anual, Receitas e Despesas)."
-                           data-en="Dashboard reports (Yearly summary, Income, and Expenses)."
-                           data-es="Informes del Panel de control (Resumen anual, Ingresos y Gastos)."
-                           data-fr="Rapports du Tableau de bord (Résumé annuel, Revenus et Dépenses)."
-                           data-de="Dashboard-Berichte (Jahresübersicht, Einnahmen und Ausgaben).">
-                        </a>
-                    </li>
-                    <li class="alteracao-item">
-                        <span class="tag tag-novo">
-                            <a data-pt="Novo" data-en="New" data-es="Nuevo" data-fr="Nouveau" data-de="Neu"></a>
-                        </span>
-                        <a data-pt="Relatórios de Contas, Categorias, Contatos e Marcadores."
-                           data-en="Accounts, Categories, Contacts, and Tags reports."
-                           data-es="Informes de Cuentas, Categorías, Contactos y Etiquetas."
-                           data-fr="Rapports des Comptes, Catégories, Contacts et Étiquettes."
-                           data-de="Berichte zu Konten, Kategorien, Kontakten und Markierungen.">
-                        </a>
-                    </li>
-                    <li class="alteracao-item">
-                        <span class="tag tag-melhoria">
-                            <a data-pt='Melhoria'
-                               data-en='Tweak' 
-                               data-es='Mejora' 
-                               data-fr='Amélior.' 
-                               data-de='Upgrade'>
-                            </a>
-                        </span>
-                        <a data-pt="Relatórios de Lançamentos."
-                           data-en="Transaction reports."
-                           data-es="Informes de Movimientos."
-                           data-fr="Rapports des Opérations."
-                           data-de="Buchungsberichte.">
-                        </a>
-                    </li>                   
-                    <li class="alteracao-item">
-                        <span class="tag tag-correcao">
-                            <a data-pt='Correção' 
-                               data-en='Fix' 
-                               data-es='Ajuste'
-                               data-fr='Correct.' 
-                               data-de='Behoben'>
-                            </a>
-                        </span>
-                        <a data-pt="Correção da rotina de exportação para PDF."
-                           data-en="Fixed PDF export routine."
-                           data-es="Corrección de la rutina de exportación a PDF."
-                           data-fr="Correction de la routine d'exportation au format PDF."
-                           data-de="Korrektur der PDF-Exportroutine.">
-                        </a>
-                    </li>
-                    <li class="alteracao-item">
-                        <span class="tag tag-correcao">
-                            <a data-pt='Correção' 
-                               data-en='Fix' 
-                               data-es='Ajuste'
-                               data-fr='Correct.' 
-                               data-de='Behoben'>
-                            </a>
-                        </span>
-                        <a data-pt="Correção na conversão entre unidades de medida distintas (milímetros e polegadas) na geração de relatórios."
-                           data-en="Fix for the conversion between different units of measurement (millimeters and inches) when generating reports."
-                           data-es="Corrección en la conversión entre distintas unidades de medida (milímetros y pulgadas) al generar informes."
-                           data-fr="Correction de la conversion entre différentes unités de mesure (millimètres et pouces) lors de la génération de rapports."
-                           data-de="Behebung der Umrechnung zwischen verschiedenen Maßeinheiten (Millimeter und Zoll) bei der Berichterstellung.">
-                        </a>
-                    </li>
-                </ul>
-                
-                <hr>
-                
-                <h4 class="versao-titulo-sub"><a data-pt='<i class="fa-solid fa-gear"></i>&nbsp;&nbsp;Configurações'
-                                                 data-en='<i class="fa-solid fa-gear"></i>&nbsp;&nbsp;Settings'
-                                                 data-es='<i class="fa-solid fa-gear"></i>&nbsp;&nbsp;Configuración'
-                                                 data-fr='<i class="fa-solid fa-gear"></i>&nbsp;&nbsp;Paramètres'
-                                                 data-de='<i class="fa-solid fa-gear"></i>&nbsp;&nbsp;Einstellungen'></a>
-                </h4>
-                <ul class="alteracoes">
-                    <li class="alteracao-item">
-						<span class="tag tag-quente">
-                            <a data-pt='<i class="fa-solid fa-fire"></i>Novo'
-                               data-en='<i class="fa-solid fa-fire"></i>New' 
-                               data-es='<i class="fa-solid fa-fire"></i>Nuevo' 
-                               data-fr='<i class="fa-solid fa-fire"></i>Nouv.' 
-                               data-de='<i class="fa-solid fa-fire"></i>Neu'>
-                            </a>
-                        </span>
-                        <a data-pt='Nova aba <B>Dashboard</B> para configuração de aparência, personalização e cores de todos os gráficos.'
-                           data-en='New <B>Dashboard</B> tab for configuring the appearance, customization, and colors of all charts.'
-                           data-es='Nueva pestaña <B>Panel de control</B> para configurar la apariencia, personalización y colores de todos los gráficos.'
-                           data-fr='Nouvel onglet <B>Tableau de bord</B> pour la configuration de l’apparence, de la personnalisation et des couleurs de tous les graphiques.'
-                           data-de='Neuer Tab <B>Dashboard</B> zum Konfigurieren von Darstellung, Anpassung und Farben aller Diagramme.'>
-                        </a>
-                    </li>
-                    <li class="alteracao-item">
-						<span class="tag tag-quente">
-                            <a data-pt='<i class="fa-solid fa-fire"></i>Novo'
-                               data-en='<i class="fa-solid fa-fire"></i>New' 
-                               data-es='<i class="fa-solid fa-fire"></i>Nuevo' 
-                               data-fr='<i class="fa-solid fa-fire"></i>Nouv.' 
-                               data-de='<i class="fa-solid fa-fire"></i>Neu'>
-                            </a>
-                        </span>
-                        <a data-pt="Opção para definir se o progresso da importação do extrato será salvo ao fechar o arquivo de dados."
-                           data-en="Option to define whether statement import progress will be saved when closing the data file."
-                           data-es="Opción para definir si el progreso de la importación del extracto se guardará al cerrar el archivo de datos."
-                           data-fr="Option permettant de définir si la progression de l'importation du relevé sera enregistrée lors de la fermeture du fichier de données."
-                           data-de="Option zum Festlegen, ob der Fortschritt des Kontoauszugsimports beim Schließen der Datendatei gespeichert wird.">
-                        </a>
-                    </li>
-                    <li class="alteracao-item">
-                        <span class="tag tag-novo">
-                            <a data-pt="Novo" data-en="New" data-es="Nuevo" data-fr="Nouveau" data-de="Neu"></a>
-                        </span>
-                        <a data-pt="Opção para escolher se serão exibidas dicas ao passar o mouse sobre as colunas."
-                           data-en="Option to choose whether tooltips are displayed when hovering over columns."
-                           data-es="Opción para elegir si se mostrarán sugerencias al pasar el ratón sobre las columnas."
-                           data-fr="Option permettant de choisir si des infobulles s'affichent au survol des colonnes."
-                           data-de="Option zur Auswahl, ob beim Überfahren der Spalten mit der Maus Hinweise angezeigt werden.">
-                        </a>
-                    </li>
-                    <li class="alteracao-item">
-                        <span class="tag tag-novo">
-                            <a data-pt="Novo" data-en="New" data-es="Nuevo" data-fr="Nouveau" data-de="Neu"></a>
-                        </span>
-                        <a data-pt="Opção para configurar valores predefinidos ao cadastrar um novo contato, um novo lançamento ou uma transferência entre contas."
-                           data-en="Option to configure default values when registering a new contact, a new transaction, or an account transfer."
-                           data-es="Opción para configurar valores predefinidos al registrar un nuevo contacto, un nuevo movimiento o una transferencia entre cuentas."
-                           data-fr="Option permettant de configurer des valeurs prédéfinies lors de l'enregistrement d'un nouveau contact, d'une nouvelle opération ou d'un transfert entre comptes."
-                           data-de="Option zum Festlegen von Standardwerten beim Anlegen eines neuen Kontakts, einer neuen Buchung oder einer Kontoübertragung.">
-                        </a>
-                    </li>			
-                </ul>
-				
+		
                 <hr>
 
                 <h4 class="versao-titulo-sub"><a data-pt='<i class="fa-regular fa-image"></i>&nbsp;&nbsp;Imagens'
@@ -1001,97 +610,25 @@
 				
 				<ul class="alteracoes">
 					<li class="alteracao-item-sub-imagem">
-						<div class="screenshot-grid" id="gallery-1-1-0" style="display: flex; gap: 12px; margin-top: 10px;">							
-							<img src="images/dbmoney_update_1.1.0_1.webp" 
-								 alt=""
-								 data-caption-pt="Aba de ícones totalmente personalizáveis"
-								 data-caption-en="Fully customizable icons tab"
-								 data-caption-es="Pestaña de iconos totalmente personalizables"
-								 data-caption-fr="Onglet d'icônes entièrement personnalisables"
-								 data-caption-de="Tab mit vollständig anpassbaren Symbolen"
-								 onclick="openModal(0, 'gallery-1-1-0')"
-								 style="max-width: 60px; height: 60px;">
-							<img src="images/dbmoney_update_1.1.0_2.webp" 
-								 alt=""
-								 data-caption-pt="Tela de dashboard totalmente reformulada"
-								 data-caption-en="Completely redesigned dashboard screen"
-								 data-caption-es="Pantalla del panel de control totalmente rediseñada"
-								 data-caption-fr="Écran du tableau de bord entièrement repensé"
-								 data-caption-de="Vollständig überarbeiteter Dashboard-Bildschirm"
-								 onclick="openModal(1, 'gallery-1-1-0')"
-								 style="max-width: 60px; height: 60px;">
-							<img src="images/dbmoney_update_1.1.0_3.webp" 
-								 alt=""
-								 data-caption-pt="Relatórios do dashboard"
-								 data-caption-en="Dashboard reports"
-								 data-caption-es="Informes del panel de control"
-								 data-caption-fr="Rapports du tableau de bord"
-								 data-caption-de="Dashboard-Berichte"
-								 onclick="openModal(2, 'gallery-1-1-0')"
-								 style="max-width: 60px; height: 60px;">
-							<img src="images/dbmoney_update_1.1.0_4.webp" 
-								 alt=""
-								 data-caption-pt="Tela de lançamentos com as alterações aplicadas"
-								 data-caption-en="Transactions screen with the new updates applied"
-								 data-caption-es="Pantalla de movimientos con las modificaciones aplicadas"
-								 data-caption-fr="Écran des opérations avec les modifications appliquées"
-								 data-caption-de="Buchungsbildschirm mit den übernommenen Änderungen"
-								 onclick="openModal(3, 'gallery-1-1-0')"
-								 style="max-width: 60px; height: 60px;">
-							<img src="images/dbmoney_update_1.1.0_5.webp" 
-								 alt=""
-								 data-caption-pt="Nova tela de transferência entre contas"
-								 data-caption-en="New account transfer screen"
-								 data-caption-es="Nueva pantalla de transferencia entre cuentas"
-								 data-caption-fr="Nouvel écran de virement entre comptes"
-								 data-caption-de="Neuer Bildschirm für Umbuchungen zwischen Konten"
-								 onclick="openModal(4, 'gallery-1-1-0')"
-								 style="max-width: 60px; height: 60px;">
-							<img src="images/dbmoney_update_1.1.0_6.webp" 
-								 alt=""
-								 data-caption-pt="Relatório de lançamentos"
-								 data-caption-en="Transactions report"
-								 data-caption-es="Informe de movimientos"
-								 data-caption-fr="Rapport des opérations"
-								 data-caption-de="Buchungsbericht"
-								 onclick="openModal(5, 'gallery-1-1-0')"
-								 style="max-width: 60px; height: 60px;">
-							<img src="images/dbmoney_update_1.1.0_7.webp" 
-								 alt=""
-								 data-caption-pt="Relatório de categorias"
-								 data-caption-en="Categories report"
-								 data-caption-es="Informe de categorías"
-								 data-caption-fr="Rapport des catégories"
-								 data-caption-de="Kategorienbericht"
-								 onclick="openModal(6, 'gallery-1-1-0')"
-								 style="max-width: 60px; height: 60px;">								 
-							<img src="images/dbmoney_update_1.1.0_8.webp" 
-								 alt=""
-								 data-caption-pt="Tela de configurações com novos recursos"
-								 data-caption-en="Settings screen with new features"
-								 data-caption-es="Pantalla de configuración con nuevas funciones"
-								 data-caption-fr="Écran des paramètres avec de nouvelles fonctionnalités"
-								 data-caption-de="Einstellungsbildschirm mit neuen Funktionen"
-								 onclick="openModal(7, 'gallery-1-1-0')"
-								 style="max-width: 60px; height: 60px;">
-							<img src="images/dbmoney_update_1.1.0_9.webp" 
-								 alt=""
-								 data-caption-pt="Nova aba de configuração do dashboard"
-								 data-caption-en="New dashboard configuration tab"
-								 data-caption-es="Nueva pestaña de configuración del panel de control"
-								 data-caption-fr="Nouvel onglet de configuration du tableau de bord"
-								 data-caption-de="Neuer Tab zur Dashboard-Konfiguration"
-								 onclick="openModal(8, 'gallery-1-1-0')"
-								 style="max-width: 60px; height: 60px;">
-							<img src="images/dbmoney_update_1.1.0_10.webp"
-								 alt=""
-								 data-caption-pt="Gerenciador de arquivos CSV (Importação)"
-								 data-caption-en="CSV file manager (Import)"
-								 data-caption-es="Administrador de archivos CSV (Importación)"
-								 data-caption-fr="Gestionnaire de fichiers CSV (Importation)"
-								 data-caption-de="CSV-Dateimanager (Import)"
-								 onclick="openModal(9, 'gallery-1-1-0')"
-								 style="max-width: 60px; height: 60px;">
+						<div class="screenshot-grid" id="gallery-1-1-1" style="display: flex; gap: 6px; margin-top: 10px;">
+							<img src="images/dbmoney_update_1.1.1_1.webp"
+								 alt="Calendário de lançamentos financeiros"
+								 data-caption-pt="Calendário de lançamentos financeiros"
+								 data-caption-en="Financial transactions calendar"
+								 data-caption-es="Calendario de movimientos financieros"
+								 data-caption-fr="Calendrier des opérations financières"
+								 data-caption-de="Kalender für Finanzbuchungen"
+								 onclick="openModal(0, 'gallery-1-1-1')"
+								 style="max-width: 65px; height: 45px;">
+							<img src="images/dbmoney_update_1.1.1_2.webp"
+								 alt="Configuração de aparência e preferências do calendário"
+								 data-caption-pt="Configuração de aparência e preferências do calendário"
+								 data-caption-en="Calendar appearance and preferences settings"
+								 data-caption-es="Configuración de apariencia y preferencias del calendario"
+								 data-caption-fr="Paramètres d'apparence et préférences du calendrier"
+								 data-caption-de="Einstellungen für Darstellung und Präferenzen des Kalenders"
+								 onclick="openModal(1, 'gallery-1-1-1')"
+								 style="max-width: 65px; height: 45px;">
 						</div>
 					</li>
 				</ul>

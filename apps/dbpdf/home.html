@@ -10,7 +10,9 @@
 	<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"/>
 	<link href="https://fonts.googleapis.com" rel="preconnect"/>
 	<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+	<!--
 	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+	-->
 
 	<script src="https://tally.so/widgets/embed.js"></script>
 
@@ -34,7 +36,7 @@
 			--vermelho-dbpdf: #A95153;
 			--branco: #ffffff;
 			--font-body: "Inter", "Segoe UI", sans-serif;
-			--font-mono: "JetBrains Mono", "Consolas", monospace;	
+			--font-mono: "JetBrains Mono", "Consolas", monospace;
 		}
 
 		* {
@@ -164,18 +166,21 @@
 		}
 
 		.alteracao-item {
+			display: flex;
+			align-items: center;
 			margin-bottom: 0.8rem;
 			font-size: 0.9rem;
 			color: var(--cinza-escuro);
 			padding-left: 1.2rem;
-			position: relative;
+			position: relative;		
 		}
+		
 
 		.alteracao-item::before {
 			content: '■';
 			position: absolute;
 			left: 0;
-			color: var(--cinza-escuro);
+			color: var(--azul-medio);
 			font-weight: bold;
 		}
 
@@ -196,28 +201,57 @@
 
 		.alteracao-item-sub-imagem {
 			margin-bottom: 0.8rem;
-			font-size: 0.8rem;
-			padding-left: 2.7rem;
+			font-size: 0.9rem;
+			padding-left: 1.2rem;
 			position: relative;
 		}
 
 		.alteracao-item-sub-imagem::before {
-			content: '•';
+			content: '■';
 			position: absolute;			
-			left: 1.5rem;
+			left: 0;
 			top: 30%;
-			color: var(--cinza-escuro);
+			color: var(--azul-medio);
 			font-weight: bold;
 		}
 
 		.tag {
-			display: inline-block;
-			padding: 0.2rem 0.6rem;
-			border-radius: 4px;
-			font-size: 0.8rem;
-			font-weight: bold;
+			flex-shrink: 0;
+			display: inline-flex;
+			align-items: center;
+			gap: 8px;
+			font-family: var(--font-mono);
+			font-size: 0.6rem;
+			font-weight: 600;
+			letter-spacing: 0.08em;
+			padding: 8px 12px;
+			border-radius: 5px;
 			margin-right: 0.5rem;
+			line-height: 1;
+			text-decoration: none;
+			min-width: 75px;
+			justify-content: center;
 		}
+
+		.tag a {
+			display: inline-flex;
+			align-items: center;
+			gap: 8px;
+			font-family: inherit;
+			font-size: inherit;
+			font-weight: inherit;
+			letter-spacing: inherit;
+			color: inherit;
+			text-decoration: none;
+		}
+
+		.tag pre {
+			margin: 0;
+			font-family: inherit;
+			font-size: inherit;
+			font-weight: inherit;
+			letter-spacing: inherit;
+		}		
 
 		.tag-novo {
 			background-color: var(--verde-claro);
@@ -232,6 +266,11 @@
 		.tag-melhoria {
 			background-color: #e3f2fd;
 			color: #1565c0;
+		}
+
+		.tag-quente {
+			background-color: #F3EDF7;
+			color: #6A1B9A;
 		}
 
 		.tag-imagens {
@@ -429,8 +468,8 @@
 		}
 
 		.review-screenshots img {
-			width: 65px;
-			height: 42px;
+			width: 118px;
+			height: 76px;
 			object-fit: contain;
 			display: block;
 			border-radius: 6px;
@@ -456,8 +495,8 @@
 
 		.gallery-more img {
 			display: block;
-			width: 65px;
-			height: 42px;
+			width: 118px;
+			height: 76px;
 			object-fit: cover;
 		}
 
@@ -597,6 +636,7 @@
 				<hr class="review-box-divider"">
 
 				<div class="review-screenshots" id="gallery-dbmoney">
+					<!-- Imagens visíveis -->
 					<img src="../../images/dbmoney_screen_01.webp"
 							alt="Screen 01" 
 							data-caption-pt="Tela de abertura (acesso aos seus arquivos e informações gerais)"
@@ -623,9 +663,19 @@
 							data-caption-fr="Écran principal des transactions (revenus et dépenses)"
 							data-caption-de="Hauptbildschirm für Buchungen (Einnahmen und Ausgaben)"
 							onclick="openModal(2, 'gallery-dbmoney')">
+							
+					<img src="../../images/dbmoney_screen_04.webp"
+						alt="Screen 04"
+						data-caption-pt="Calendário de lançamentos"
+						data-caption-en="Transaction calendar"
+						data-caption-es="Calendario de movimientos"
+						data-caption-fr="Calendrier des opérations"
+						data-caption-de="Buchungskalender"
+						onclick="openModal(3, 'gallery-dbmoney')">
 					
-					<div class="gallery-more" onclick="openModal(3, 'gallery-dbmoney')">
-						<img src="../../images/dbmoney_screen_04.webp"
+					<!-- Acesso às demais imagens -->
+					<div class="gallery-more" onclick="openModal(4, 'gallery-dbmoney')">
+						<img src="../../images/dbmoney_screen_05.webp"
 							alt="More screenshots"
 							data-caption-pt="Tela de edição de lançamento e escolha de ícones para contas e categorias"
 							data-caption-en="Transaction editing screen with icon selection for accounts and categories"
@@ -633,127 +683,169 @@
 							data-caption-fr="Écran de modification des transactions et choix des icônes para comptes et catégories"
 							data-caption-de="Buchungsbearbeitung und Auswahl von Symbolen für Konten und Kategorien">
 						<div class="gallery-more-overlay">
-							<span class="gallery-more-count">+14</span>
+							<span class="gallery-more-count">+18</span>
+							<small data-pt="Mais capturas"
+								data-en="More screenshots"
+								data-es="Más capturas"
+								data-fr="Plus de captures"
+								data-de="Weitere Screenshots">
+							</small>				
 						</div>
 					</div>
-
-					<div class="gallery-hidden">			
-						<img src="../../images/dbmoney_screen_05.webp"
-								alt="Screen 05"
-								data-caption-pt="Tela de edição de lançamento com campos personalizados pelo usuário"
-								data-caption-en="Transaction editing screen with user-customized fields"
-								data-caption-es="Pantalla de edición de movimientos con campos personalizados por el usuario"
-								data-caption-fr="Écran de modification des transactions avec champs personnalisés par l'utilisateur"
-								data-caption-de="Buchungsbearbeitung mit benutzerdefinierten Feldern"
-								onclick="openModal(4, 'gallery-dbmoney')">
-
+					
+					<!-- Imagens restantes: continuam disponíveis para o modal -->
+					<div class="gallery-hidden">
 						<img src="../../images/dbmoney_screen_06.webp"
-								alt="Screen 06"
+							alt="More screenshots"
+							data-caption-pt="Tela de edição de lançamento com campos personalizados pelo usuário"
+							data-caption-en="Transaction editing screen with user-customized fields"
+							data-caption-es="Pantalla de edición de movimientos con campos personalizados por el usuario"
+							data-caption-fr="Écran de modification des transactions avec champs personnalisés par l'utilisateur"
+							data-caption-de="Buchungsbearbeitung mit benutzerdefinierten Feldern"
+							onclick="openModal(5, 'gallery-dbmoney')">
+						<img src="../../images/dbmoney_screen_07.webp"
+								alt="Screen 07"
 								data-caption-pt="Alto poder de manipulação de dados (customização de filtros)"
 								data-caption-en="Powerful data management (customizable filters)"
 								data-caption-es="Gran capacidad de gestión de datos (personalización de filtros)"
 								data-caption-fr="Puissante gestion des données (personnalisation des filtres)"
 								data-caption-de="Leistungsstarke Datenverwaltung (anpassbare Filter)"
-								onclick="openModal(5, 'gallery-dbmoney')">
+								onclick="openModal(6, 'gallery-dbmoney')">
 
-						<img src="../../images/dbmoney_screen_07.webp"
-								alt="Screen 07"
+						<img src="../../images/dbmoney_screen_08.webp"
+								alt="Screen 08"
 								data-caption-pt="Inclusão de multiplos lançamentos / Geraçao de parcelas"
 								data-caption-en="Batch transaction entry / Installment generator"
 								data-caption-es="Entrada de múltiples movimientos / Generación de cuotas"
 								data-caption-fr="Saisie de transactions multiples / Génération d'échéances"
 								data-caption-de="Erfassung mehrerer Buchungen / Ratenzahlungsgenerator"
-								onclick="openModal(6, 'gallery-dbmoney')">
+								onclick="openModal(7, 'gallery-dbmoney')">
 
-						<img src="../../images/dbmoney_screen_08.webp"
-								alt="Screen 08"
+						<img src="../../images/dbmoney_screen_09.webp"
+								alt="Screen 09"
 								data-caption-pt="Alteração de lançamentos em lote"
 								data-caption-en="Bulk editing of transactions"
 								data-caption-es="Edición masiva de movimientos"
 								data-caption-fr="Modification en masse des transactions"
 								data-caption-de="Massenbearbeitung von Buchungen"
-								onclick="openModal(7, 'gallery-dbmoney')">
+								onclick="openModal(8, 'gallery-dbmoney')">
 
-						<img src="../../images/dbmoney_screen_09.webp"
-								alt="Screen 09"
+						<img src="../../images/dbmoney_screen_10.webp"
+								alt="Screen 10"
 								data-caption-pt="Replicação de lançamentos para outro período"
 								data-caption-en="Duplicate transactions to another period"
 								data-caption-es="Replicación de movimientos a otro período"
 								data-caption-fr="Duplication de transactions sur une autre période"
 								data-caption-de="Kopieren von Buchungen in einen anderen Zeitraum"
-								onclick="openModal(8, 'gallery-dbmoney')">
+								onclick="openModal(9, 'gallery-dbmoney')">
 
-						<img src="../../images/dbmoney_screen_10.webp"
-								alt="Screen 10"
+						<img src="../../images/dbmoney_screen_11.webp"
+								alt="Screen 11"
 								data-caption-pt="Unificação/conciliação de lançamentos (eliminação de duplicados)"
 								data-caption-en="Transaction merging/reconciliation (duplicate elimination)"
 								data-caption-es="Unificación/conciliación de movimientos (eliminación de duplicados)"
 								data-caption-fr="Fusion/rapprochement des transactions (élimination dos doublons)"
 								data-caption-de="Zusammenführung/Abgleich von Buchungen (Bereinigung von Duplikaten)"
-								onclick="openModal(9, 'gallery-dbmoney')">
+								onclick="openModal(10, 'gallery-dbmoney')">
 
-						<img src="../../images/dbmoney_screen_11.webp"
-								alt="Screen 11"
+						<img src="../../images/dbmoney_screen_12.webp"
+								alt="Screen 12"
 								data-caption-pt="Desmembrar lançamento em 2 ou mais parcelas"
 								data-caption-en="Split transaction into 2 or more installments"
 								data-caption-es="Dividir movimiento en 2 o más cuotas"
 								data-caption-fr="Fractionner la transaction en 2 échéances ou plus"
 								data-caption-de="Buchung in 2 oder mehr Raten aufteilen"
-								onclick="openModal(10, 'gallery-dbmoney')">
-
-						<img src="../../images/dbmoney_screen_12.webp"
-								alt="Screen 12"
-								data-caption-pt="Importação de extratos bancários OFX"
-								data-caption-en="OFX bank statement import"
-								data-caption-es="Importación de extractos bancarios OFX"
-								data-caption-fr="Importation de relevés bancaires OFX"
-								data-caption-de="Kontoauszugsimport (OFX)"
-								onclick="openModal(11, 'gallery-dbmoney')">	
+								onclick="openModal(11, 'gallery-dbmoney')">
 
 						<img src="../../images/dbmoney_screen_13.webp"
 								alt="Screen 13"
+								data-caption-pt="Importação de arquivos (OFX e CSV)"
+								data-caption-en="File import (OFX and CSV)"
+								data-caption-es="Importación de archivos (OFX y CSV)"
+								data-caption-fr="Importation de fichiers (OFX et CSV)"
+								data-caption-de="Dateiimport (OFX und CSV)"
+								onclick="openModal(12, 'gallery-dbmoney')">	
+								
+						<img src="../../images/dbmoney_screen_14.webp"
+								alt="Screen 14"
+								data-caption-pt="Automatizadores de importação"
+								data-caption-en="Import automation rules"
+								data-caption-es="Automatizadores de importación"
+								data-caption-fr="Automatisation des importations"
+								data-caption-de="Import-Automatisierungen"
+								onclick="openModal(13, 'gallery-dbmoney')">
+
+						<img src="../../images/dbmoney_screen_15.webp"
+								alt="Screen 15"
+								data-caption-pt="Gerenciador de arquivos CSV"
+								data-caption-en="CSV file manager"
+								data-caption-es="Gestor de archivos CSV"
+								data-caption-fr="Gestionnaire de fichiers CSV"
+								data-caption-de="CSV-Dateimanager"
+								onclick="openModal(14, 'gallery-dbmoney')">
+
+						<img src="../../images/dbmoney_screen_16.webp"
+								alt="Screen 16"
 								data-caption-pt="Configurações da barra lateral (exibição, cálculo de saldos e aparência)"
 								data-caption-en="Sidebar settings (display, balance calculations, and appearance)"
 								data-caption-es="Configuración de la barra lateral (visualización, cálculo de saldos y apariencia)"
 								data-caption-fr="Paramètres de la barre latérale (affichage, calcul dos soldes et apparence)"
 								data-caption-de="Seitenleisten-Einstellungen (Anzeige, Saldenberechnung und Erscheinungsbild)"
-								onclick="openModal(12, 'gallery-dbmoney')">	
+								onclick="openModal(15, 'gallery-dbmoney')">	
 
-						<img src="../../images/dbmoney_screen_14.webp"
-								alt="Screen 14"
+						<img src="../../images/dbmoney_screen_17.webp"
+								alt="Screen 17"
 								data-caption-pt="Preferências (exibição, totalizadores, moeda padrão e campos personalizados)"
 								data-caption-en="Preferences (display, summary totals, default currency, and custom fields)"
 								data-caption-es="Preferencias (visualización, totalizadores, moneda predeterminada y campos personalizados)"
 								data-caption-fr="Préférences (affichage, totaliseurs, devise par défaut et champs personnalisés)"
 								data-caption-de="Einstellungen (Anzeige, Gesamtsummen, Standardwährung und benutzerdefinierte Felder)"
-								onclick="openModal(13, 'gallery-dbmoney')">	
+								onclick="openModal(16, 'gallery-dbmoney')">	
 
-						<img src="../../images/dbmoney_screen_15.webp"
-								alt="Screen 15"
+						<img src="../../images/dbmoney_screen_18.webp"
+								alt="Screen 18"
 								data-caption-pt="Configurações de aparência da tela de lançamentos e extrato bancário"
 								data-caption-en="Appearance settings for transactions and bank statement screens"
 								data-caption-es="Configuración de apariencia de la pantalla de movimientos y extracto bancario"
 								data-caption-fr="Paramètres d'apparence des écrans de transactions et relevés bancaires"
 								data-caption-de="Design-Einstellungen für Buchungen und Kontoauszüge"
-								onclick="openModal(14, 'gallery-dbmoney')">
+								onclick="openModal(17, 'gallery-dbmoney')">
 
-						<img src="../../images/dbmoney_screen_16.webp"
-								alt="Screen 16"
+						<img src="../../images/dbmoney_screen_19.webp"
+								alt="Screen 19"
+								data-caption-pt="Configurações de aparência da tela de Dashboard"
+								data-caption-en="Appearance settings for the Dashboard screen"
+								data-caption-es="Configuración de apariencia de la pantalla de Dashboard"
+								data-caption-fr="Paramètres d'apparence de l'écran Tableau de bord"
+								data-caption-de="Design-Einstellungen für den Dashboard-Bildschirm"
+								onclick="openModal(18, 'gallery-dbmoney')">
+
+						<img src="../../images/dbmoney_screen_20.webp"
+								alt="Screen 20"
 								data-caption-pt="Tela de manutenção de contas (ajuste de saldos e formato de moeda personalizado)"
 								data-caption-en="Account management screen (balance adjustments and custom currency format)"
 								data-caption-es="Pantalla de gestión de cuentas (ajuste de saldos y formato de moneda personalizado)"
 								data-caption-fr="Écran de gestion dos comptes (ajustement dos soldes et format de devise personnalisé)"
 								data-caption-de="Konto-Verwaltungsbildschirm (Saldo-Anpassungen und benutzerdefiniertes Währungsformat)"
-								onclick="openModal(15, 'gallery-dbmoney')">
+								onclick="openModal(19, 'gallery-dbmoney')">
 
-						<img src="../../images/dbmoney_screen_17.webp"
-								alt="Screen 17"
+						<img src="../../images/dbmoney_screen_21.webp"
+								alt="Screen 21"
 								data-caption-pt="Exemplo de relatório da tela de lançamentos"
 								data-caption-en="Sample transactions report"
 								data-caption-es="Ejemplo de informe de la pantalla de movimientos"
 								data-caption-fr="Exemple de rapport sur l'écran des transactions"
 								data-caption-de="Beispielbericht der Buchungsansicht"
-								onclick="openModal(16, 'gallery-dbmoney')">
+								onclick="openModal(20, 'gallery-dbmoney')">
+								
+						<img src="../../images/dbmoney_screen_22.webp"
+								alt="Screen 22"
+								data-caption-pt="Exemplo de relatório do Dashboard"
+								data-caption-en="Sample Dashboard report"
+								data-caption-es="Ejemplo de informe del Dashboard"
+								data-caption-fr="Exemple de rapport du Tableau de bord"
+								data-caption-de="Beispielbericht des Dashboards"
+								onclick="openModal(21, 'gallery-dbmoney')">
 					</div>
 				</div>
 			</div>
@@ -768,70 +860,37 @@
             
 			<div class="versao">
 				<div class="versao-header">
-					<h3 class="versao-numero">v1.0.5</h3>
-					<span class="versao-data"><a data-pt="7 de Setembro de 2026"
-												 data-en="September 7, 2026"
-												 data-es="7 de septiembre de 2026"
-												 data-fr="7 septembre 2026"
-												 data-de="7. September 2026"></a></span>
+					<h3 class="versao-numero">v1.0.6</h3>
+					<span class="versao-data">
+						<a data-pt="22 de dezembro de 2026"
+						   data-en="December 22, 2026"
+						   data-es="22 de diciembre de 2026"
+						   data-fr="22 décembre 2026"
+						   data-de="22. Dezember 2026">
+						</a>
+					</span>
 				</div>
 				<h4 class="versao-titulo"><a data-pt="Nova versão disponível"
 											 data-en="New version available"
 											 data-es="Nueva versión disponible"
 											 data-fr="Nouvelle version disponible"
-											 data-de="Neue Version verfügbar"></a></h4>			
+											 data-de="Neue Version verfügbar"></a></h4>
 
-				<ul class="alteracoes">
-					<li class="alteracao-item">
-						<span class="tag tag-novo">
-							<a data-pt="<pre>    Novo    </pre>" 
-					           data-en="<pre>   New   </pre>" 
-							   data-es="<pre>    Nuevo   </pre>" 
-							   data-fr="<pre>Nouveau</pre>" 
-							   data-de="<pre>    Neu    </pre>">
-							</a>
-						</span>
-						<a data-pt="Novo layout mais simplificado para navegação da tela inicial."
-						   data-en="New simplified layout for home screen navigation."
-						   data-es="Nuevo diseño más simplificado para la navegación de la pantalla de inicio."
-						   data-fr="Nouvelle disposition simplifiée pour la navigation sur l'écran d'accueil."
-						   data-de="Neues vereinfachtes Layout für die Navigation auf dem Startbildschirm.">
-						</a>
-					</li>
-
-					<li class="alteracao-item">
-						<span class="tag tag-novo">
-							<a data-pt="<pre>    Novo    </pre>" 
-					           data-en="<pre>   New   </pre>" 
-							   data-es="<pre>    Nuevo   </pre>" 
-							   data-fr="<pre>Nouveau</pre>" 
-							   data-de="<pre>    Neu    </pre>">
-							</a>
-						</span>
-						<a data-pt="Adicionada nova tela para contato rápido com o suporte da DevBrazil."
-						   data-en="Added a new screen for quick contact with DevBrazil support."
-						   data-es="Añadida una nueva pantalla para contacto rápido con el soporte de DevBrazil."
-						   data-fr="Ajout d'un nouvel écran pour contacter rapidement le support de DevBrazil."
-						   data-de="Neuer Bildschirm für den schnellen Kontakt mit dem DevBrazil-Support hinzugefügt.">
-						</a>
-					</li>
-				</ul>
-		
 				<ul class="alteracoes">
 					<li class="alteracao-item">
 						<span class="tag tag-melhoria">
-							<a data-pt="<pre>Melhoria</pre>"
-							   data-en="<pre> Tweak </pre>" 
-							   data-es="<pre>   Mejora   </pre>" 
-							   data-fr="<pre>Amélior.</pre>" 
-							   data-de="<pre>Optimier.</pre>">
-							</a>
+							<a data-pt='Melhoria'
+                               data-en='Tweak' 
+                               data-es='Mejora' 
+                               data-fr='Amélior.' 
+                               data-de='Upgrade'>
+                            </a>
 						</span>
-						<a data-pt="Melhoria/refatoração de rotinas de manipulação de arquivos."
-						   data-en="File handling routines improved/refactored."
-						   data-es="Mejora/refactorización de las rutinas de manipulación de archivos."
-						   data-fr="Amélioration/refactorisation des routines de manipulation de fichiers."
-						   data-de="Verbesserung/Refactoring von Dateiverarbeitungsroutinen.">
+						<a data-pt="Melhoria na abertura de arquivos pelo Explorer (a janela do dbPDF agora é trazida para o primeiro plano)."
+						   data-en="Improved opening files from Explorer (brings the dbPDF window to the foreground)."
+						   data-es="Mejora al abrir archivos desde el Explorador (trae la ventana de dbPDF al primer plano)."
+						   data-fr="Amélioration de l'ouverture des fichiers depuis l'Explorateur (ramène la fenêtre de dbPDF au premier plan)."
+						   data-de="Verbesserung beim Öffnen von Dateien über den Explorer (holt das dbPDF-Fenster in den Vordergrund).">
 						</a>
 					</li>
 				</ul>
@@ -839,12 +898,12 @@
 				<ul class="alteracoes">				
 					<li class="alteracao-item">
 						<span class="tag tag-correcao">
-							<a data-pt="<pre>Correção</pre>" 
-							   data-en="<pre>    Fix     </pre>" 
-							   data-es="<pre>Corrección</pre>" 
-							   data-fr="<pre>Correct. </pre>" 
-							   data-de="<pre>Behoben </pre>">
-							</a>
+                            <a data-pt='Correção' 
+                               data-en='Fix' 
+                               data-es='Ajuste'
+                               data-fr='Correct.' 
+                               data-de='Behoben'>
+                            </a>
 						</span>
 						<a data-pt="Correção de pequenos bugs." 
 						   data-en="Minor bug fixes."
