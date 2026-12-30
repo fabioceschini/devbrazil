@@ -278,6 +278,59 @@
 			color: #721C38;
 		}
 
+		.tag-dbmoney {			
+			margin: 0; /* o espaçamento fica por conta do .review-tags */
+			gap: 6px;
+			margin-right: 0.3rem;
+			margin-bottom: 4px;
+			padding: 8px 10px;
+			letter-spacing: 0.08em;
+			min-width: 0;
+			/* 
+			color: var(--azul-dbmoney);
+			background-color: rgba(0, 74, 153, 0.048);
+			background-color: #f7f8fc;
+			border: 1px solid #b2bfd3;
+			 */
+
+			color: var(--roxo-dbradio); 
+			background-color: rgba(106,27,154,0.08);
+
+			/*
+			gap: 6px;
+			padding: 8px 10px;
+			letter-spacing: 0.08em;			
+			min-width: 0px;
+			color: var(--azul-dbmoney); 
+			background-color: rgba(0,74,153,0.08);
+			margin-top: 15px; 
+			margin-bottom: 10px;
+			margin-right: 0.3rem;
+			*/
+		}
+
+		.tag-dbmoney-free {			
+			margin: 0; /* o espaçamento fica por conta do .review-tags */
+			gap: 6px;
+			margin-right: 0.3rem;
+			/* margin-top: 12px; */
+			margin-bottom: 6px;
+			padding: 8px 8px;
+			letter-spacing: 0.08em;
+			min-width: 0;
+			color: var(--azul-dbmoney); 
+			background-color: rgba(0,74,153,0.08);
+		}
+
+		.review-tags {
+			display: flex;
+			flex-wrap: wrap;
+			align-items: center;
+			gap: 6px;
+			margin-left: 53px; /* mesmo recuo do ícone (40px) + gap (12px) + margem do texto */
+			margin-top: 8px;
+		}		
+
 		/* Estilos para seção de vídeos */
 		.videos-grid {
 			display: grid;
@@ -420,7 +473,7 @@
 		.review-box-main {
 			display: flex;
 			align-items: center;
-			gap: 12px;
+			gap: 12px;			
 		}
 
 		.review-box-icon {
@@ -432,7 +485,7 @@
 
 		.review-box-text {
 			flex: 1;
-			min-width: 0;			
+			min-width: 0;
 		}
 
 		.review-box-text a {			
@@ -456,7 +509,7 @@
 		.review-box-divider {
 			border: 0;
 			border-top: 1px solid #dce1fc;
-			margin: 6px 10px 12px 53px;
+			margin: 8px 10px 13px 53px;
 		}
 
 		/* Miniaturas */
@@ -465,6 +518,7 @@
 			align-items: center;
 			gap: 12px;
 			margin-left: 53px;
+			margin-bottom: 15px;
 		}
 
 		.review-screenshots img {
@@ -623,11 +677,11 @@
 
 						<div class="review-box-description">
 							<a 
-							data-pt="O <strong>dbMoney Personal</strong> é um poderoso software de finanças pessoais feito para quem deseja controle total da sua vida financeira sem abrir mão da privacidade. <strong>Baixe gratuitamente.</strong>"
-							data-en="<strong>dbMoney Personal</strong> is a powerful personal finance software built for those who want full control of their financial life without compromising privacy. <strong>Download for free.</strong>"
-							data-es="<strong>dbMoney Personal</strong> es un potente software de finanzas personales diseñado para quienes desean un control total de su vida financiera sin renunciar a la privacidad. <strong>Descárgalo gratis.</strong>"
-							data-fr="<strong>dbMoney Personal</strong> est un puissant logiciel de finances personnelles conçu pour ceux qui souhaitent un contrôle total de leur vie financière sans compromettre leur vie privée. <strong>Téléchargez gratuitement.</strong>"
-							data-de="<strong>dbMoney Personal</strong> ist eine leistungsstarke Software für persönliche Finanzen für alle, die die volle Kontrolle über ihr Finanzleben suchen, ohne auf Privatsphäre zu verzichten. <strong>Kostenlos herunterladen.</strong>">
+							data-pt="O <strong>dbMoney Personal</strong> é um poderoso software de finanças pessoais feito para quem deseja controle total da sua vida financeira sem abrir mão da privacidade."
+							data-en="<strong>dbMoney Personal</strong> is a powerful personal finance software built for those who want full control of their financial life without compromising privacy."
+							data-es="<strong>dbMoney Personal</strong> es un potente software de finanzas personales diseñado para quienes desean un control total de su vida financiera sin renunciar a la privacidad."
+							data-fr="<strong>dbMoney Personal</strong> est un puissant logiciel de finances personnelles conçu pour ceux qui souhaitent un contrôle total de leur vie financière sans compromettre leur vie privée."
+							data-de="<strong>dbMoney Personal</strong> ist eine leistungsstarke Software für persönliche Finanzen für alle, die die volle Kontrolle über ihr Finanzleben suchen, ohne auf Privatsphäre zu verzichten.">
 							</a>
 						</div>
 					</div>
@@ -846,8 +900,67 @@
 								data-caption-fr="Exemple de rapport du Tableau de bord"
 								data-caption-de="Beispielbericht des Dashboards"
 								onclick="openModal(21, 'gallery-dbmoney')">
-					</div>
+					</div>					
 				</div>
+
+				<hr class="review-box-divider"">
+
+				<div class="review-tags">
+					<span class="tag tag-dbmoney" 
+						data-pt='<i class="fa-solid fa-plane-slash"></i>100% Offline' 
+						data-en='<i class="fa-solid fa-plane-slash"></i>100% Offline' 
+						data-es='<i class="fa-solid fa-plane-slash"></i>100% Offline' 
+						data-fr='<i class="fa-solid fa-plane-slash"></i>100 % Hors Ligne' 
+						data-de='<i class="fa-solid fa-plane-slash"></i>100% Offline'>
+					</span>
+					
+					<span class="tag tag-dbmoney"
+						data-pt='<i class="fa-solid fa-calendar-xmark"></i>Sem Mensalidades'
+						data-en='<i class="fa-solid fa-calendar-xmark"></i>No Subscription'
+						data-es='<i class="fa-solid fa-calendar-xmark"></i>Sin Mensualidades'
+						data-fr='<i class="fa-solid fa-calendar-xmark"></i>Sans Abonnement'
+						data-de='<i class="fa-solid fa-calendar-xmark"></i>Keine Monatsgebühren'>
+					</span>
+
+					<span class="tag tag-dbmoney" 
+						data-pt='<i class="fas fa-bolt"></i>Performance Nativa'
+						data-en='<i class="fas fa-bolt"></i>Native Performance'
+						data-es='<i class="fas fa-bolt"></i>Rendimiento Nativo'
+						data-fr='<i class="fas fa-bolt"></i>Performance Native'
+						data-de='<i class="fas fa-bolt"></i>Native Performance'>
+					</span>
+
+					<span class="tag tag-dbmoney" 
+						data-pt='<i class="fa-solid fa-download"></i>Importação de Extratos'
+						data-en='<i class="fa-solid fa-download"></i>Bank Statement Import'
+						data-es='<i class="fa-solid fa-download"></i>Importación de Extractos'
+						data-fr='<i class="fa-solid fa-download"></i>Importation de Relevés'
+						data-de='<i class="fa-solid fa-download"></i>Kontoauszugsimport'>
+					</span>
+
+					<!--
+					<span class="tag tag-dbmoney" 
+						data-pt='<i class="fa-solid fa-tag"></i>Categorização flexível'
+						data-en='<i class="fa-solid fa-tag"></i>Flexible Categorization'
+						data-es='<i class="fa-solid fa-tag"></i>Categorización Flexible'
+						data-fr='<i class="fa-solid fa-tag"></i>Catégorisation Flexible'
+						data-de='<i class="fa-solid fa-tag"></i>Flexible Kategorisierung'>
+					</span>
+					-->	
+				</div>
+
+				<hr class="review-box-divider"">
+
+				<div class="review-tags">
+					<span class="tag tag-dbmoney-free" 
+						data-pt='<i class="fa-solid fa-heart"></i>A versão Basic é GRATUITA e SEM PROPAGANDAS' 
+						data-en='<i class="fa-solid fa-heart"></i>The Basic version is FREE and AD-FREE'
+						data-es='<i class="fa-solid fa-heart"></i>La versión Basic es GRATIS y SIN ANUNCIOS' 
+						data-fr='<i class="fa-solid fa-heart"></i>La version Basic est GRATUITE et SANS PUBLICITÉ' 
+						data-de='<i class="fa-solid fa-heart"></i>Die Basic-Version ist KOSTENLOS und WERBEFREI'>
+					</span>
+				</div>
+
 			</div>
 		</div>
 
